@@ -1,0 +1,10 @@
+{
+  "train": {
+    "accuracy": 1.0,
+    "auc": 1.0
+  },
+  "validation": {
+    "accuracy": 0.9,
+    "auc": 0.9635709818636649
+  }
+}
